@@ -147,6 +147,19 @@
       "filePath": "data/files/doc-1794199307330-hlj8kp-HCF中文三相电充电机操作维修说明书.pdf",
       "downloadCount": 0,
       "uploadTime": 1794199310506
+    },
+    {
+      "id": "doc-1796624686916-u5u3pb",
+      "title": "HCB Single-Phase Battery Charger Operating and Maintenance Manual",
+      "description": "",
+      "categoryId": "cat-1787531632032",
+      "filename": "HCB Single-Phase Battery Charger Operating and Maintenance Manual.pdf",
+      "filetype": "pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 1507815,
+      "filePath": "data/files/doc-1796624686916-u5u3pb-HCB_Single-Phase_Battery_Charger_Operating_and_Maintenance_Manual.pdf",
+      "downloadCount": 0,
+      "uploadTime": 1796624690162
     }
   ],
   "initialized": true
