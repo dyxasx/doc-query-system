@@ -160,6 +160,19 @@
       "filePath": "data/files/doc-1797651469103-202yew-HCD_Three-Phase_Battery_Charger_Operating_and_Maintenance_Manual.pdf",
       "downloadCount": 0,
       "uploadTime": 1797651472880
+    },
+    {
+      "id": "doc-1797651478746-1eobwv",
+      "title": "HCD中文版操作维修说明书说明书",
+      "description": "",
+      "categoryId": "cat-1787531652837",
+      "filename": "HCD中文版操作维修说明书说明书.pdf",
+      "filetype": "pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 1394243,
+      "filePath": "data/files/doc-1797651478746-1eobwv-HCD中文版操作维修说明书说明书.pdf",
+      "downloadCount": 0,
+      "uploadTime": 1797651481838
     }
   ],
   "initialized": true
