@@ -134,6 +134,19 @@
       "filePath": "data/files/doc-1797651397008-2glm2o-HCB_Single-Phase_Battery_Charger_Operating_and_Maintenance_Manual.pdf",
       "downloadCount": 0,
       "uploadTime": 1797651400179
+    },
+    {
+      "id": "doc-1797651407243-i1u29g",
+      "title": "HCB中文单相电充电机操作维修说明书",
+      "description": "",
+      "categoryId": "cat-1787531632032",
+      "filename": "HCB中文单相电充电机操作维修说明书.pdf",
+      "filetype": "pdf",
+      "mimeType": "application/pdf",
+      "fileSize": 1083073,
+      "filePath": "data/files/doc-1797651407243-i1u29g-HCB中文单相电充电机操作维修说明书.pdf",
+      "downloadCount": 0,
+      "uploadTime": 1797651410305
     }
   ],
   "initialized": true
